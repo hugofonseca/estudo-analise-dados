@@ -4,7 +4,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 # formatar dados
-vale3_df = pd.read_csv('analise-dados/VALE3.csv')
+vale3_df = pd.read_csv('VALE3.csv')
 vale3_resumo = vale3_df[['Data', 'Último']].copy()
 vale3_resumo.columns = ['Data', 'Fechamento']
 vale3_resumo['Data'] = vale3_resumo['Data'].str.replace('.','/')
